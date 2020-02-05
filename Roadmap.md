@@ -14,5 +14,6 @@ Here's a general overview of the flow and components needed for the three differ
 
 # **System 3: Maintenance**
 ## Comments:
-
+The data from the maintenance system is vital; it should be displayed on the Data Management system UI for instant access, and also have a separate output port in case of System 2 failure.
 ## Diagram:
+![Station Maintenance System](https://i.gyazo.com/922dd795838846924883704d3228469e.png)
