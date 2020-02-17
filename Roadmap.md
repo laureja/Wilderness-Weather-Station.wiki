@@ -17,3 +17,5 @@ We should wireframe UI elements before developing them.
 The data from the maintenance system is vital; it should be displayed on the Data Management system UI for instant access, and also have a separate output port in case of System 2 failure.
 ## Diagram:
 ![Station Maintenance System](https://i.gyazo.com/922dd795838846924883704d3228469e.png)
+
+
